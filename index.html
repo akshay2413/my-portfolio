@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Akshay — Entry-Level Software Engineer and Recent Graduate focused on full-stack development, backend systems, REST APIs, MySQL, and machine learning."
+  />
+  <title>Akshay — Entry-Level Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Full-Viewport Live 3D Scroll-Driven Background -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-3d-layer" id="bg-3d-layer">
+      <canvas id="bg-canvas"></canvas>
+    </div>
+    <div class="bg-vignette"></div>
+  </div>
+
+  <!-- Sticky Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Akshay portfolio home">
+        <span class="brand-glyph" aria-hidden="true">A</span>
+        <span class="brand-word">Akshay</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-content">
+    <!-- Hero Section floating cleanly around the center 3D portrait -->
+    <section class="hero-section" aria-labelledby="hero-name">
+      <div class="container hero-layout">
+        <div class="hero-left">
+          <p class="hero-kicker">ENTRY-LEVEL SOFTWARE ENGINEER</p>
+          <h1 class="hero-display" id="hero-name">AKSHAY</h1>
+          <p class="hero-headline">
+            Entry-Level Software Engineer | Recent Graduate | Eager to Build and Learn
+          </p>
+          <p class="hero-summary">
+            &ldquo;I love turning &lsquo;What if?&rsquo; into &lsquo;It works!&rsquo; I build
+            software, untangle tricky problems, and keep learning along the way. Explore my projects
+            to see what I can create&mdash;and imagine what we could build together.&rdquo;
+          </p>
+
+          <div class="hero-actions">
+            <a class="pill-cta" href="#projects">
+              <span>VIEW PROJECTS</span>
+              <span class="pill-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <a class="pill-ghost" href="#contact">CONTACT ME</a>
+          </div>
+
+          <div class="hero-socials" aria-label="External profiles">
+            <a
+              class="social-pill"
+              href="https://github.com/akshay2413"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Akshay on GitHub (opens in a new tab)"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              class="social-pill"
+              href="https://www.linkedin.com/in/akshay-m-901652253"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Akshay on LinkedIn (opens in a new tab)"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Center open gap so the live 3D scroll portrait shines through -->
+        <div class="hero-spacer" aria-hidden="true"></div>
+
+        <!-- Right Crisp Editorial Floating Card -->
+        <aside class="hero-right-card" aria-label="Availability and recent background">
+          <div class="availability-block">
+            <p class="availability-kicker">
+              <span>OPEN FOR</span>
+              <span class="status-dot" aria-hidden="true"></span>
+            </p>
+            <p class="availability-role">
+              Software<br />Engineering Roles
+            </p>
+          </div>
+
+          <div class="panel-highlight">
+            <p class="highlight-kicker">RECENT EXPERIENCE</p>
+            <p class="highlight-body">
+              Full-Stack Developer Intern at Gradtwin (6 months) working with Java, Spring Boot,
+              REST APIs, MySQL, React.js, and Python ML workflows.
+            </p>
+            <p class="highlight-meta">
+              <strong>PANIMALAR COLLEGE</strong>
+              <span>Computer Science &amp; Business Science</span>
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="glass-panel section-panel">
+          <div class="section-header">
+            <p class="section-kicker">01 / ABOUT</p>
+            <h2 class="section-title" id="about-heading">
+              Building dependable software from user interface to database
+            </h2>
+          </div>
+
+          <div class="about-copy">
+            <p class="about-lead">
+              I am an entry-level software engineer and recent graduate in Computer Science and
+              Business Science from Panimalar College with hands-on experience across full-stack
+              development, backend systems, REST APIs, relational databases, and machine learning.
+            </p>
+            <p class="about-body">
+              From creating reusable React.js interfaces to building structured backend services
+              with Java, Spring Boot, Spring Data JPA, and ASP.NET Core Web API, I enjoy connecting
+              application layers cleanly with MySQL persistence. Through my six-month internship and
+              personal projects, I have also worked with Python and Scikit-learn to bring
+              data-driven regression models into complete software workflows.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header section-header-floating">
+          <p class="section-kicker">02 / SKILLS</p>
+          <h2 class="section-title" id="skills-heading">Technologies &amp; engineering areas</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="glass-card skill-group">
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>Java</li>
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>C#</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-group">
+            <h3>Frontend</h3>
+            <ul class="tag-list">
+              <li>React.js</li>
+              <li>Vite</li>
+              <li>HTML5</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-group">
+            <h3>Backend &amp; APIs</h3>
+            <ul class="tag-list">
+              <li>Spring Boot</li>
+              <li>Spring Data JPA</li>
+              <li>ASP.NET Core Web API</li>
+              <li>REST APIs</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-group">
+            <h3>Databases</h3>
+            <ul class="tag-list">
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-group">
+            <h3>Machine Learning &amp; Data</h3>
+            <ul class="tag-list">
+              <li>Scikit-learn</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Random Forest Regression</li>
+            </ul>
+          </article>
+
+          <article class="glass-card skill-group">
+            <h3>Tools &amp; Build</h3>
+            <ul class="tag-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Maven</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <article class="glass-panel section-panel">
+          <div class="section-header">
+            <p class="section-kicker">03 / EXPERIENCE</p>
+            <h2 class="section-title" id="experience-heading">Internship experience</h2>
+          </div>
+
+          <div class="experience-top">
+            <div>
+              <h3 class="experience-role">Full-Stack Developer Intern</h3>
+              <p class="experience-company">Gradtwin</p>
+            </div>
+            <span class="duration-pill">6 months</span>
+          </div>
+
+          <p class="experience-summary">
+            Gained hands-on experience developing software across the frontend and backend. Worked
+            with Java and Spring Boot on REST APIs, connected application data to MySQL, and used
+            Python and machine-learning concepts in work related to a predictive control project.
+          </p>
+
+          <h4 class="responsibilities-title">Key Responsibilities &amp; Contributions</h4>
+          <ul class="responsibilities-list">
+            <li>Worked on backend services using Java and Spring Boot.</li>
+            <li>Built and worked with REST APIs for communication between application components.</li>
+            <li>Integrated services with MySQL for data storage and retrieval.</li>
+            <li>Used Python for data and machine-learning tasks.</li>
+            <li>
+              Collaborated on turning project requirements into software features and resolving
+              development issues.
+            </li>
+            <li>
+              Contributed to a water quality prediction workflow involving a Random Forest model, 11
+              input features, a Java Spring Boot backend, a React.js frontend, REST APIs, and MySQL.
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header-floating">
+          <p class="section-kicker">04 / PROJECTS</p>
+          <h2 class="section-title" id="projects-heading">Full-stack &amp; ML projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Cloud Monitor -->
+          <article class="glass-card project-card">
+            <div class="project-meta">
+              <span class="project-badge">Personal Project</span>
+              <span class="project-type">Cloud Infrastructure Monitoring Dashboard</span>
+            </div>
+            <h3 class="project-title">Cloud Monitor</h3>
+            <p class="project-purpose">
+              A web dashboard for displaying cloud infrastructure monitoring information and system
+              status in an interactive interface.
+            </p>
+            <div class="project-contribution">
+              <h4>Contribution</h4>
+              <p>
+                Created reusable dashboard components with React.js, JavaScript, HTML5, and CSS;
+                integrated REST APIs; connected a React frontend with an ASP.NET Core Web API and
+                MySQL. Worked through frontend-to-backend data integration, organizing monitoring
+                information, and debugging across the application layers.
+              </p>
+            </div>
+            <ul class="tag-list project-tags" aria-label="Cloud Monitor technologies">
+              <li>React.js</li>
+              <li>JavaScript</li>
+              <li>HTML5</li>
+              <li>CSS</li>
+              <li>C#</li>
+              <li>ASP.NET Core Web API</li>
+              <li>MySQL</li>
+              <li>REST APIs</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="pill-cta pill-cta-sm project-details-btn"
+                data-project="cloud-monitor"
+              >
+                <span>View Details</span>
+                <span class="pill-arrow" aria-hidden="true">&#8599;</span>
+              </button>
+              <a
+                class="repo-link"
+                href="https://github.com/akshay2413/Cloud-Monitor.git"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Cloud Monitor GitHub repository (opens in a new tab)"
+              >
+                GitHub Repo &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Data-Driven Predictive Control of Linear Processes -->
+          <article class="glass-card project-card">
+            <div class="project-meta">
+              <span class="project-badge">Personal Project</span>
+              <span class="project-type">Water Quality Prediction Application</span>
+            </div>
+            <h3 class="project-title">Data-Driven Predictive Control of Linear Processes</h3>
+            <p class="project-purpose">
+              An end-to-end application that uses water quality measurements to generate predictions
+              from a Random Forest regression model.
+            </p>
+            <div class="project-contribution">
+              <h4>Contribution</h4>
+              <p>
+                Developed a model using 11 water quality input features, including pH, specific
+                conductance, dissolved oxygen, and temperature. Processed data and evaluated the
+                model with Python, Pandas, NumPy, and Scikit-learn. Built backend services with Java
+                and Spring Boot and contributed to connecting the React interface, backend,
+                prediction component, and MySQL database through REST APIs.
+              </p>
+            </div>
+            <ul class="tag-list project-tags" aria-label="Predictive Control technologies">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>React.js</li>
+              <li>Python</li>
+              <li>MySQL</li>
+              <li>Scikit-learn</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>REST APIs</li>
+            </ul>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="pill-cta pill-cta-sm project-details-btn"
+                data-project="predictive-control"
+              >
+                <span>View Details</span>
+                <span class="pill-arrow" aria-hidden="true">&#8599;</span>
+              </button>
+              <a
+                class="repo-link"
+                href="https://github.com/akshay2413/predictive-analysis.git"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Data-Driven Predictive Control GitHub repository (opens in a new tab)"
+              >
+                GitHub Repo &#8599;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Secure Bank -->
+          <article class="glass-card project-card">
+            <div class="project-meta">
+              <span class="project-badge">Personal Project</span>
+              <span class="project-type">Full-Stack Banking Application</span>
+            </div>
+            <h3 class="project-title">Secure Bank</h3>
+            <p class="project-purpose">
+              A banking application for customer and account management, deposits, withdrawals, and
+              transaction history.
+            </p>
+            <div class="project-contribution">
+              <h4>Contribution</h4>
+              <p>
+                Implemented eight REST API operations for customer management and account
+                transactions. Structured the backend with Controller&ndash;Service&ndash;Repository
+                layers, connected the frontend using JavaScript and Vite, and used Spring Data JPA
+                with MySQL for persistence.
+              </p>
+            </div>
+            <ul class="tag-list project-tags" aria-label="Secure Bank technologies">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Spring Data JPA</li>
+              <li>React.js</li>
+              <li>JavaScript</li>
+              <li>Vite</li>
+              <li>MySQL</li>
+              <li>REST APIs</li>
+              <li>Maven</li>
+            </ul>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="pill-cta pill-cta-sm project-details-btn"
+                data-project="secure-bank"
+              >
+                <span>View Details</span>
+                <span class="pill-arrow" aria-hidden="true">&#8599;</span>
+              </button>
+              <a
+                class="repo-link"
+                href="https://github.com/akshay2413/secure-bank.git"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Secure Bank GitHub repository (opens in a new tab)"
+              >
+                GitHub Repo &#8599;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header section-header-floating">
+          <p class="section-kicker">05 / EDUCATION &amp; CERTIFICATIONS</p>
+          <h2 class="section-title" id="education-heading">Academic foundation &amp; training</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="glass-card edu-card edu-degree">
+            <span class="edu-type">Degree</span>
+            <h3>Computer Science and Business Science</h3>
+            <p class="edu-org">Panimalar College</p>
+          </article>
+
+          <article class="glass-card edu-card">
+            <span class="edu-type">Training Program</span>
+            <h3>Master Program in Full Stack</h3>
+            <p class="edu-org">FITA Training</p>
+          </article>
+
+          <article class="glass-card edu-card">
+            <span class="edu-type">Certification</span>
+            <h3>Java Programming for Beginners</h3>
+            <p class="edu-org">Simplilearn</p>
+          </article>
+
+          <article class="glass-card edu-card">
+            <span class="edu-type">Certification</span>
+            <h3>OCI Professional Generative AI</h3>
+            <p class="edu-org">Oracle</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="glass-panel contact-card">
+          <div class="contact-copy">
+            <p class="section-kicker">06 / CONTACT</p>
+            <h2 class="section-title" id="contact-heading">
+              Let&rsquo;s build something together
+            </h2>
+            <p class="contact-lead">
+              Looking for an entry-level software engineer eager to contribute, debug across the
+              stack, and grow with your engineering team? Reach out directly by email or connect on
+              GitHub and LinkedIn.
+            </p>
+            <div class="contact-actions">
+              <a
+                class="pill-cta resume-download-btn"
+                href="Akshay_M_Resume.pdf"
+                download="Akshay_M_Resume.pdf"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Download Resume (PDF)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-links">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-row">
+                <a class="contact-link" href="mailto:akshay200475@gmail.com">
+                  akshay200475@gmail.com
+                </a>
+                <button
+                  type="button"
+                  class="btn-copy"
+                  id="copy-email-btn"
+                  data-email="akshay200475@gmail.com"
+                  aria-label="Copy email address akshay200475@gmail.com"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <a
+                class="contact-link"
+                href="https://github.com/akshay2413"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/akshay2413
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                class="contact-link"
+                href="https://www.linkedin.com/in/akshay-m-901652253"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                linkedin.com/in/akshay-m-901652253
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Akshay &middot; Entry-Level Software Engineer</p>
+      <a href="#top" class="back-to-top">Back to top &#8593;</a>
+    </div>
+  </footer>
+
+  <!-- Accessible Project Details Modal -->
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-panel">
+      <div class="dialog-header">
+        <div>
+          <p class="dialog-kicker" id="dialog-type"></p>
+          <h3 class="dialog-title" id="dialog-title"></h3>
+        </div>
+        <button
+          type="button"
+          class="dialog-close"
+          id="dialog-close"
+          aria-label="Close project details"
+        >
+          &times;
+        </button>
+      </div>
+
+      <div class="dialog-body">
+        <div class="dialog-block">
+          <h4>Purpose</h4>
+          <p id="dialog-purpose"></p>
+        </div>
+
+        <div class="dialog-block">
+          <h4>Work &amp; Architecture</h4>
+          <p id="dialog-contribution"></p>
+        </div>
+
+        <div class="dialog-block">
+          <h4>Technologies</h4>
+          <ul class="tag-list" id="dialog-tags"></ul>
+        </div>
+
+        <div class="dialog-block">
+          <h4>Repository</h4>
+          <a
+            class="dialog-repo-link"
+            id="dialog-repo-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          ></a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Floating AI Portfolio Assistant -->
+  <div class="ai-widget" id="ai-widget">
+    <section
+      class="ai-panel"
+      id="ai-panel"
+      role="dialog"
+      aria-label="Ask AI about Akshay"
+      hidden
+    >
+      <header class="ai-header">
+        <div class="ai-title-wrap">
+          <span class="ai-avatar" aria-hidden="true">A</span>
+          <div>
+            <h2 class="ai-title">Akshay&rsquo;s Assistant</h2>
+            <p class="ai-subtitle">Online &middot; Happy to help</p>
+          </div>
+        </div>
+        <div class="ai-header-actions">
+          <button
+            type="button"
+            class="ai-icon-btn"
+            id="ai-reset"
+            title="Reset conversation"
+            aria-label="Reset conversation"
+          >
+            &#8635;
+          </button>
+          <button
+            type="button"
+            class="ai-icon-btn"
+            id="ai-close"
+            title="Close assistant"
+            aria-label="Close assistant"
+          >
+            &times;
+          </button>
+        </div>
+      </header>
+
+      <div class="ai-messages" id="ai-messages" aria-live="polite"></div>
+
+      <div class="ai-prompts" id="ai-prompts" aria-label="Suggested questions">
+        <button type="button" class="ai-chip" data-question="Who is Akshay?">
+          Who is Akshay?
+        </button>
+        <button
+          type="button"
+          class="ai-chip"
+          data-question="Tell me about his Gradtwin internship"
+        >
+          Gradtwin internship
+        </button>
+        <button type="button" class="ai-chip" data-question="What projects has he built?">
+          Projects
+        </button>
+        <button type="button" class="ai-chip" data-question="What are his technical skills?">
+          Tech skills
+        </button>
+        <button type="button" class="ai-chip" data-question="How can I contact Akshay?">
+          Contact
+        </button>
+      </div>
+
+      <form class="ai-form" id="ai-form">
+        <label class="sr-only" for="ai-input">Ask a question about Akshay</label>
+        <input
+          type="text"
+          class="ai-input"
+          id="ai-input"
+          placeholder="Type a message..."
+          autocomplete="off"
+        />
+        <button type="submit" class="ai-send" aria-label="Send question">
+          Send
+        </button>
+      </form>
+    </section>
+
+    <button
+      type="button"
+      class="ai-launcher"
+      id="ai-launcher"
+      aria-expanded="false"
+      aria-controls="ai-panel"
+    >
+      <span class="ai-launcher-dot" aria-hidden="true"></span>
+      <span>Chat with Assistant</span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
